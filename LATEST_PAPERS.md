@@ -1,3 +1,3 @@
-# ML paper digest for 2026-12-30
+# ML paper digest for 2026-12-31
 
 _no new papers in the last window._
